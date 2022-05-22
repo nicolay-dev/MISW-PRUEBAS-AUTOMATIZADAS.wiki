@@ -37,3 +37,4 @@ En la misma se definió un nuevo comando de cypress llamado "generateFixture" co
 
 - En el siguiente archivo de excel se encuentra la definición de los oráculos de cada uno de los escenarios: 
 
+- Tener en cuenta que las pruebas que no pasen, es porque están relacionadas a un ISSUE que ha sido debidamente reportado en este repositorio. 
