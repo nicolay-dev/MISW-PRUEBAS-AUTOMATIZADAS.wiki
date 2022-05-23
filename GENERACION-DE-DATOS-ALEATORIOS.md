@@ -35,6 +35,6 @@ En la misma se definió un nuevo comando de cypress llamado "generateFixture" co
 
 # DEFINICIÓN DE ORÁCULOS PARA CADA UNO DE LOS ESCENARIOS 
 
-- En el siguiente archivo de excel se encuentra la definición de los oráculos de cada uno de los escenarios: [Oráculos](https://uniandes-my.sharepoint.com/:x:/g/personal/y_joyag_uniandes_edu_co/EdxOwiq_HCVAuQo72P9U4hQBNLp8wZ-urJWu3kVzpwGmFg?e=EgGqjz)
+- En el siguiente archivo de excel se encuentra la definición de los oráculos de cada uno de los escenarios: [Oráculos](https://uniandes-my.sharepoint.com/:x:/g/personal/y_joyag_uniandes_edu_co/EdxOwiq_HCVAuQo72P9U4hQBNLp8wZ-urJWu3kVzpwGmFg?e=4gyfkE)
 
 - Tener en cuenta que las pruebas que no pasen, es porque están relacionadas a un ISSUE que ha sido debidamente reportado en este repositorio. 
